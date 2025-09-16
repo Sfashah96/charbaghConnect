@@ -6,7 +6,7 @@ import { businesses, Business } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Phone, MapPin, User, Building } from 'lucide-react';
+import { Phone, MapPin, User, Building, CalendarDays } from 'lucide-react';
 
 export default function BusinessDetailPage({ params }: { params: { slug: string } }) {
   const business = businesses.find((b) => b.slug === params.slug);
@@ -20,8 +20,7 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
   ).slice(0, 3);
 
   const image = PlaceHolderImages.find((img) => img.id === business.imageId);
-  const mapUrl = `https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=${business.location.lat},${business.location.lng}`;
-
+  
   return (
     <div className="container mx-auto px-4 py-12 md:px-6">
       <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
@@ -49,7 +48,7 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
               <CardTitle>About {business.name}</CardTitle>
             </CardHeader>
             <CardContent>
-              <p className="text-muted-foreground">{business.description}</p>
+              <p className="text-lg text-muted-foreground">{business.description}</p>
             </CardContent>
           </Card>
         </div>
@@ -60,6 +59,11 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
               <CardTitle>Business Details</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 text-sm">
+              <div className="flex items-center gap-3">
+                <Building className="h-5 w-5 text-primary" />
+                <span className="font-medium">Category:</span>
+                <span className="text-muted-foreground capitalize">{business.category}</span>
+              </div>
               <div className="flex items-center gap-3">
                 <User className="h-5 w-5 text-primary" />
                 <span className="font-medium">Owner:</span>
@@ -77,6 +81,11 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
                   <p className="text-muted-foreground">{business.address}</p>
                 </div>
               </div>
+               <div className="flex items-center gap-3">
+                <CalendarDays className="h-5 w-5 text-primary" />
+                <span className="font-medium">Member Since:</span>
+                <span className="text-muted-foreground">{new Date(business.createdAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })}</span>
+              </div>
             </CardContent>
           </Card>
           
@@ -86,16 +95,9 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
             </CardHeader>
             <CardContent>
                 <div className="aspect-w-16 aspect-h-9 rounded-md overflow-hidden border">
-                    <p className="p-4 text-center text-muted-foreground bg-muted">Map would be here. Requires Google Maps API Key.</p>
-                    {/* <iframe
-                        src={mapUrl}
-                        width="100%"
-                        height="100%"
-                        style={{ border: 0 }}
-                        allowFullScreen={false}
-                        loading="lazy"
-                        referrerPolicy="no-referrer-when-downgrade"
-                    ></iframe> */}
+                    <div className="p-4 text-center text-muted-foreground bg-muted flex items-center justify-center">
+                        <p>Map requires a Google Maps API Key to be displayed.</p>
+                    </div>
                 </div>
             </CardContent>
           </Card>
