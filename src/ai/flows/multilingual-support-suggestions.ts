@@ -2,9 +2,9 @@
 'use server';
 
 /**
- * @fileOverview A multilingual support AI agent that suggests translations for text in English, Urdu, Pashto, and Dari.
+ * @fileOverview A multilingual support AI agent that suggests translations for text in selected languages.
  *
- * - suggestTranslations - A function that suggests translations for a given text.
+ * - suggestTranslations - A function that suggests translations for a given text into user-selected languages.
  * - SuggestTranslationsInput - The input type for the suggestTranslations function.
  * - SuggestTranslationsOutput - The return type for the suggestTranslations function.
  */
@@ -14,16 +14,17 @@ import {z} from 'genkit';
 
 const SuggestTranslationsInputSchema = z.object({
   text: z.string().describe('The text to translate.'),
+  targetLanguages: z.array(z.string()).describe('A list of languages to translate the text into.'),
 });
 export type SuggestTranslationsInput = z.infer<
   typeof SuggestTranslationsInputSchema
 >;
 
 const SuggestTranslationsOutputSchema = z.object({
-  english: z.string().describe('The translated text in English.'),
-  urdu: z.string().describe('The translated text in Urdu.'),
-  pashto: z.string().describe('The translated text in Pashto.'),
-  dari: z.string().describe('The translated text in Dari.'),
+  english: z.string().optional().describe('The translated text in English.'),
+  urdu: z.string().optional().describe('The translated text in Urdu.'),
+  pashto: z.string().optional().describe('The translated text in Pashto.'),
+  dari: z.string().optional().describe('The translated text in Dari.'),
 });
 export type SuggestTranslationsOutput = z.infer<
   typeof SuggestTranslationsOutputSchema
@@ -39,19 +40,12 @@ const prompt = ai.definePrompt({
   name: 'suggestTranslationsPrompt',
   input: {schema: SuggestTranslationsInputSchema},
   output: {schema: SuggestTranslationsOutputSchema},
-  prompt: `You are a translation expert. Translate the given text into English, Urdu, Pashto, and Dari.
+  prompt: `You are a translation expert. Translate the given text into the following languages: {{targetLanguages}}.
 
 Text: {{{text}}}
 
-Ensure that the translations are accurate and natural-sounding.
-
-English:
-
-Urdu:
-
-Pashto: 
-
-Dari: `,
+Provide translations ONLY for the languages requested. If a language is not requested, do not include it in the output.
+`,
 });
 
 const suggestTranslationsFlow = ai.defineFlow(
