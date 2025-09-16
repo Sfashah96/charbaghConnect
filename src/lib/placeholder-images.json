@@ -29,6 +29,36 @@
       "description": "A bustling local market in a Swat town.",
       "imageUrl": "https://picsum.photos/seed/tourism4/600/400",
       "imageHint": "local market"
+    },
+    {
+      "id": "business-1",
+      "description": "Exterior of a hotel.",
+      "imageUrl": "https://picsum.photos/seed/business1/600/400",
+      "imageHint": "hotel exterior"
+    },
+    {
+      "id": "business-2",
+      "description": "Interior of a clinic.",
+      "imageUrl": "https://picsum.photos/seed/business2/600/400",
+      "imageHint": "clinic interior"
+    },
+    {
+      "id": "business-3",
+      "description": "A well-stocked shop.",
+      "imageUrl": "https://picsum.photos/seed/business3/600/400",
+      "imageHint": "shop interior"
+    },
+    {
+      "id": "business-4",
+      "description": "A restaurant with a view.",
+      "imageUrl": "https://picsum.photos/seed/business4/600/400",
+      "imageHint": "restaurant view"
+    },
+    {
+      "id": "business-5",
+      "description": "A computer repair shop.",
+      "imageUrl": "https://picsum.photos/seed/business5/600/400",
+      "imageHint": "computer repair"
     }
   ]
 }

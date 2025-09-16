@@ -1,3 +1,4 @@
+
 export const tourismAttractions = [
   {
     id: '1',
@@ -93,4 +94,89 @@ export const forumTopics = [
     createdAt: '1 week ago',
     replyCount: 23,
   },
+];
+
+export type Business = {
+  id: string;
+  name: string;
+  slug: string;
+  category: "restaurant" | "hotel" | "shop" | "clinic" | "service";
+  description: string;
+  ownerName: string;
+  phone: string;
+  address: string;
+  location: {
+    lat: number;
+    lng: number;
+  };
+  imageId: string;
+  createdAt: string;
+};
+
+export const businesses: Business[] = [
+    {
+        id: '1',
+        name: 'Charbagh Hotel & Restaurant',
+        slug: 'charbagh-hotel-restaurant',
+        category: 'hotel',
+        description: 'A family-friendly hotel in the heart of Charbagh, offering traditional Swati cuisine and comfortable rooms.',
+        ownerName: 'Haji Karim',
+        phone: '+92 333 1234567',
+        address: 'Main Bazaar, Charbagh Swat',
+        location: { lat: 35.115, lng: 72.470 },
+        imageId: 'business-1',
+        createdAt: '2023-01-15T10:00:00Z',
+    },
+    {
+        id: '2',
+        name: 'Swat Herbal Clinic',
+        slug: 'swat-herbal-clinic',
+        category: 'clinic',
+        description: 'Providing natural herbal remedies trusted by locals for generations.',
+        ownerName: 'Dr. Zahir Shah',
+        phone: '+92 345 9876543',
+        address: 'Near Charbagh Bus Stand, Swat',
+        location: { lat: 35.120, lng: 72.475 },
+        imageId: 'business-2',
+        createdAt: '2023-02-20T14:30:00Z',
+    },
+    {
+        id: '3',
+        name: 'Al-Madina Super Store',
+        slug: 'al-madina-super-store',
+        category: 'shop',
+        description: 'General store with groceries, household items, and daily essentials.',
+        ownerName: 'Abdul Rahim',
+        phone: '+92 332 5551234',
+        address: 'Charbagh Main Road, Swat',
+        location: { lat: 35.118, lng: 72.468 },
+        imageId: 'business-3',
+        createdAt: '2023-03-10T09:00:00Z',
+    },
+    {
+        id: '4',
+        name: 'Swat View Restaurant',
+        slug: 'swat-view-restaurant',
+        category: 'restaurant',
+        description: 'Enjoy delicious local and continental dishes with a panoramic view of the Swat valley.',
+        ownerName: 'Imran Khan',
+        phone: '+92 300 1122334',
+        address: 'Hilltop, Charbagh',
+        location: { lat: 35.112, lng: 72.472 },
+        imageId: 'business-4',
+        createdAt: '2023-04-05T18:00:00Z',
+    },
+    {
+        id: '5',
+        name: 'Charbagh Computer Services',
+        slug: 'charbagh-computer-services',
+        category: 'service',
+        description: 'Your one-stop shop for computer repairs, software installation, and internet services.',
+        ownerName: 'Nadeem Ahmed',
+        phone: '+92 313 9876543',
+        address: 'Side street, Main Bazaar, Charbagh',
+        location: { lat: 35.116, lng: 72.469 },
+        imageId: 'business-5',
+        createdAt: '2023-05-01T11:00:00Z',
+    }
 ];

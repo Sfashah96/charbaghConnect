@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Map, LifeBuoy, Languages, MessageSquare } from 'lucide-react';
+import { ArrowRight, Map, LifeBuoy, Languages, MessageSquare, Briefcase } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const quickLinks = [
@@ -11,6 +11,12 @@ const quickLinks = [
     description: 'Explore the scenic beauty and attractions of Charbagh.',
     href: '/tourism',
     icon: <Map className="h-8 w-8 text-primary" />,
+  },
+  {
+    title: 'Business Directory',
+    description: 'Find local businesses and services in the community.',
+    href: '/businesses',
+    icon: <Briefcase className="h-8 w-8 text-primary" />,
   },
   {
     title: 'Forum',
