@@ -9,6 +9,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/tourism", label: "Tourism" },
+  { href: "/forum", label: "Forum" },
   { href: "/support", label: "Support" },
   { href: "/translate", label: "Translate" },
 ];

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Map, LifeBuoy, Languages } from 'lucide-react';
+import { ArrowRight, Map, LifeBuoy, Languages, MessageSquare } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const quickLinks = [
@@ -11,6 +11,12 @@ const quickLinks = [
     description: 'Explore the scenic beauty and attractions of Charbagh.',
     href: '/tourism',
     icon: <Map className="h-8 w-8 text-primary" />,
+  },
+  {
+    title: 'Forum',
+    description: 'Join community discussions on various topics.',
+    href: '/forum',
+    icon: <MessageSquare className="h-8 w-8 text-primary" />,
   },
   {
     title: 'Emergency Support',
@@ -78,7 +84,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="mx-auto grid max-w-5xl items-stretch gap-8 sm:grid-cols-2 md:gap-12 lg:grid-cols-3 mt-12">
+          <div className="mx-auto grid max-w-5xl items-stretch gap-8 sm:grid-cols-2 md:gap-12 lg:grid-cols-2 mt-12">
             {quickLinks.map((link) => (
               <Link href={link.href} key={link.title} className="block group">
                 <Card className="h-full border-2 border-transparent group-hover:border-primary group-hover:shadow-lg transition-all duration-300 transform group-hover:-translate-y-1">
