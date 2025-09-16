@@ -12,7 +12,7 @@ const fontSans = FontSans({
 });
 
 export const metadata: Metadata = {
-  title: 'SwatConnect - Your Community Hub for Charbagh Swat',
+  title: 'CharbaghConnect - Your Community Hub for Charbagh Swat',
   description:
     'Connecting the community of Charbagh Swat with news, a local directory, tourism information, job boards, and more.',
 };

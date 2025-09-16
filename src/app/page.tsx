@@ -80,7 +80,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-black/20" />
         <div className="relative container mx-auto h-full flex flex-col items-center justify-center text-center text-white space-y-6 px-4">
           <h1 className="text-4xl font-headline font-bold tracking-tight sm:text-6xl md:text-7xl lg:text-8xl">
-            Welcome to SwatConnect
+            Welcome to CharbaghConnect
           </h1>
           <p className="max-w-[800px] text-lg md:text-xl text-gray-200">
             Your digital gateway to the heart of Charbagh, Swat. Discover local stories, find opportunities, and connect with your community like never before.

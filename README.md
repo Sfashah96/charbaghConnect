@@ -1,6 +1,6 @@
-# SwatConnect: Your Community Hub for Charbagh Swat
+# CharbaghConnect: Your Community Hub for Charbagh Swat
 
-SwatConnect is a web application designed to serve as a digital hub for the community of Charbagh, Swat. It connects residents and visitors with local news, businesses, tourism information, job opportunities, and community-driven support systems.
+CharbaghConnect is a web application designed to serve as a digital hub for the community of Charbagh, Swat. It connects residents and visitors with local news, businesses, tourism information, job opportunities, and community-driven support systems.
 
 ## Key Features
 

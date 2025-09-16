@@ -8,14 +8,14 @@ export function Footer() {
         <div className="flex flex-col items-center gap-4 px-8 md:flex-row md:gap-2 md:px-0">
           <Link href="/" className="flex items-center gap-2">
             <Mountain className="h-6 w-6 text-primary" />
-            <span className="font-bold">SwatConnect</span>
+            <span className="font-bold">CharbaghConnect</span>
           </Link>
           <p className="text-center text-sm leading-loose text-muted-foreground md:text-left">
             Built for the community of Charbagh Swat.
           </p>
         </div>
         <p className="text-center text-sm text-muted-foreground md:text-right">
-          © {new Date().getFullYear()} SwatConnect. All rights reserved.
+          © {new Date().getFullYear()} CharbaghConnect. All rights reserved.
         </p>
       </div>
     </footer>
