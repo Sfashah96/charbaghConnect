@@ -59,6 +59,18 @@
       "description": "A computer repair shop.",
       "imageUrl": "https://picsum.photos/seed/business5/600/400",
       "imageHint": "computer repair"
+    },
+    {
+      "id": "business-6",
+      "description": "An electrician working on a circuit breaker.",
+      "imageUrl": "https://picsum.photos/seed/business6/600/400",
+      "imageHint": "electrician working"
+    },
+    {
+      "id": "business-7",
+      "description": "An auto mechanic repairing a car engine.",
+      "imageUrl": "https://picsum.photos/seed/business7/600/400",
+      "imageHint": "auto mechanic"
     }
   ]
 }
