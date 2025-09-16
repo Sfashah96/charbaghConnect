@@ -60,40 +60,103 @@ export const forumTopics = [
     id: '1',
     title: 'Job Opportunity: Software Engineer at Tech Firm',
     slug: 'job-opportunity-software-engineer',
-    excerpt: 'A leading tech firm in Mingora is looking for an experienced software engineer. Required skills: React, Node.js, and a passion for building great products that serve the local community. This is a great chance to work on exciting projects without leaving Swat.',
+    excerpt: 'A leading tech firm in Mingora is looking for an experienced software engineer. Required skills: React, Node.js, and a passion for building great products...',
+    content: 'A leading tech firm in Mingora is looking for an experienced software engineer. Required skills: React, Node.js, and a passion for building great products that serve the local community. This is a great chance to work on exciting projects without leaving Swat. The role involves developing and maintaining web applications, collaborating with a small team of developers, and contributing to the entire software development lifecycle. Competitive salary and benefits package offered. Interested candidates can email their resume to careers@techfirm.swat.',
     category: 'Jobs',
     author: {
       name: 'Ali Khan',
       avatarUrl: 'https://i.pravatar.cc/150?u=ali-khan',
     },
     createdAt: '2 days ago',
-    replyCount: 5,
+    replyCount: 2,
+    replies: [
+        {
+            id: '1-1',
+            author: {
+                name: 'Bilal Ahmed',
+                avatarUrl: 'https://i.pravatar.cc/150?u=bilal-ahmed',
+            },
+            content: 'This sounds like a great opportunity! Is there a link to apply directly?',
+            createdAt: '1 day ago',
+        },
+        {
+            id: '1-2',
+            author: {
+                name: 'Ali Khan',
+                avatarUrl: 'https://i.pravatar.cc/150?u=ali-khan',
+            },
+            content: 'Thanks for your interest, Bilal. You can email your resume to the address mentioned in the post. We look forward to hearing from you.',
+            createdAt: '2 hours ago',
+        }
+    ]
   },
   {
     id: '2',
     title: 'Best hiking trails for beginners near Charbagh?',
     slug: 'best-hiking-trails-beginners',
-    excerpt: 'I\'m new to hiking and looking for recommendations for easy to moderate trails around Charbagh. I\'d love to find paths with great views that aren\'t too strenuous for a family outing. Any suggestions would be greatly appreciated!',
+    excerpt: 'I\'m new to hiking and looking for recommendations for easy to moderate trails around Charbagh. I\'d love to find paths with great views...',
+    content: 'I\'m new to hiking and looking for recommendations for easy to moderate trails around Charbagh. I\'d love to find paths with great views that aren\'t too strenuous for a family outing. We have young children, so safety and accessibility are key. Any suggestions for trails that take about 2-3 hours would be greatly appreciated! We are excited to explore the natural beauty of our area.',
     category: 'Social',
     author: {
       name: 'Fatima Ahmed',
       avatarUrl: 'https://i.pravatar.cc/150?u=fatima-ahmed',
     },
     createdAt: '5 days ago',
-    replyCount: 12,
+    replyCount: 3,
+    replies: [
+        {
+            id: '2-1',
+            author: {
+                name: 'Jawad Khan',
+                avatarUrl: 'https://i.pravatar.cc/150?u=jawad-khan',
+            },
+            content: 'The trail to White Palace is quite gentle and offers stunning views. It\'s paved most of the way and very family-friendly.',
+            createdAt: '4 days ago',
+        },
+        {
+            id: '2-2',
+            author: {
+                name: 'Sana Gul',
+                avatarUrl: 'https://i.pravatar.cc/150?u=sana-gul',
+            },
+            content: 'I second the White Palace trail. Another option is the path along the Swat River just outside of town. It\'s flat and very scenic.',
+            createdAt: '4 days ago',
+        },
+        {
+            id: '2-3',
+            author: {
+                name: 'Fatima Ahmed',
+                avatarUrl: 'https://i.pravatar.cc/150?u=fatima-ahmed',
+            },
+            content: 'Thank you both for the wonderful suggestions! We will try the White Palace trail this weekend.',
+            createdAt: '3 days ago',
+        }
+    ]
   },
   {
     id: '3',
     title: 'Discussion on improving local school facilities',
     slug: 'improving-local-school-facilities',
-    excerpt: 'Let\'s start a conversation on how we, as a community, can contribute to improving the facilities in our local schools. From fundraising for new equipment to volunteering for maintenance, all ideas are welcome to support our children\'s education.',
+    excerpt: 'Let\'s start a conversation on how we, as a community, can contribute to improving the facilities in our local schools. From fundraising to volunteering...',
+    content: 'Let\'s start a conversation on how we, as a community, can contribute to improving the facilities in our local schools. From fundraising for new equipment to volunteering for maintenance, all ideas are welcome to support our children\'s education. Our schools need better libraries, science labs, and sports grounds. How can we organize ourselves to make a tangible impact? Sharing ideas and forming a committee could be a good first step.',
     category: 'Education',
     author: {
       name: 'Usman Tariq',
       avatarUrl: 'https://i.pravatar.cc/150?u=usman-tariq',
     },
     createdAt: '1 week ago',
-    replyCount: 23,
+    replyCount: 1,
+     replies: [
+        {
+            id: '3-1',
+            author: {
+                name: 'Aisha Begum',
+                avatarUrl: 'https://i.pravatar.cc/150?u=aisha-begum',
+            },
+            content: 'I\'m a retired teacher and would love to volunteer my time to help organize a fundraising campaign. I think we could start by approaching local businesses.',
+            createdAt: '6 days ago',
+        }
+    ]
   },
 ];
 

@@ -25,7 +25,7 @@ export default function ForumPage() {
 
       <div className="space-y-6">
         {forumTopics.map((topic) => (
-          <Card key={topic.id}>
+          <Card key={topic.id} className="hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
               <Link href={`/forum/${topic.slug}`}>
                   <CardTitle className="hover:text-primary transition-colors">{topic.title}</CardTitle>
@@ -43,7 +43,7 @@ export default function ForumPage() {
               </div>
             </CardHeader>
             <CardContent>
-              <CardDescription>{topic.excerpt}</CardDescription>
+              <CardDescription className="line-clamp-2">{topic.excerpt}</CardDescription>
             </CardContent>
             <CardFooter className="flex justify-between">
                 <div className="flex items-center gap-2 text-muted-foreground">
