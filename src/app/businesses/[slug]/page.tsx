@@ -6,7 +6,8 @@ import { businesses, Business } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Phone, MapPin, User, Building, CalendarDays } from 'lucide-react';
+import { Phone, MapPin, User, Building, CalendarDays, ArrowUpRight } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 
 export default function BusinessDetailPage({ params }: { params: { slug: string } }) {
   const business = businesses.find((b) => b.slug === params.slug);
@@ -21,6 +22,9 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
 
   const image = PlaceHolderImages.find((img) => img.id === business.imageId);
   
+  const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${business.location.lat},${business.location.lng}`;
+  const embedMapsUrl = `https://maps.google.com/maps?q=${business.location.lat},${business.location.lng}&z=15&output=embed`;
+
   return (
     <div className="container mx-auto px-4 py-12 md:px-6">
       <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
@@ -90,14 +94,27 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
           </Card>
           
           <Card>
-            <CardHeader>
+            <CardHeader className="flex flex-row items-center justify-between">
                 <CardTitle>Location</CardTitle>
+                <Button variant="outline" size="sm" asChild>
+                    <Link href={googleMapsUrl} target="_blank">
+                        Open Map
+                        <ArrowUpRight className="ml-2 h-4 w-4" />
+                    </Link>
+                </Button>
             </CardHeader>
             <CardContent>
-                <div className="aspect-w-16 aspect-h-9 rounded-md overflow-hidden border">
-                    <div className="p-4 text-center text-muted-foreground bg-muted flex items-center justify-center">
-                        <p>Map requires a Google Maps API Key to be displayed.</p>
-                    </div>
+                <div className="aspect-video rounded-md overflow-hidden border">
+                    <iframe
+                        src={embedMapsUrl}
+                        width="100%"
+                        height="100%"
+                        style={{ border: 0 }}
+                        allowFullScreen={false}
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        title={`Map of ${business.name}`}
+                    ></iframe>
                 </div>
             </CardContent>
           </Card>
