@@ -2,7 +2,7 @@
 'use server';
 
 /**
- * @fileOverview A multilingual support AI agent that suggests translations for text in English, Urdu, and Pashto.
+ * @fileOverview A multilingual support AI agent that suggests translations for text in English, Urdu, Pashto, and Dari.
  *
  * - suggestTranslations - A function that suggests translations for a given text.
  * - SuggestTranslationsInput - The input type for the suggestTranslations function.
@@ -23,6 +23,7 @@ const SuggestTranslationsOutputSchema = z.object({
   english: z.string().describe('The translated text in English.'),
   urdu: z.string().describe('The translated text in Urdu.'),
   pashto: z.string().describe('The translated text in Pashto.'),
+  dari: z.string().describe('The translated text in Dari.'),
 });
 export type SuggestTranslationsOutput = z.infer<
   typeof SuggestTranslationsOutputSchema
@@ -38,7 +39,7 @@ const prompt = ai.definePrompt({
   name: 'suggestTranslationsPrompt',
   input: {schema: SuggestTranslationsInputSchema},
   output: {schema: SuggestTranslationsOutputSchema},
-  prompt: `You are a translation expert. Translate the given text into English, Urdu, and Pashto.
+  prompt: `You are a translation expert. Translate the given text into English, Urdu, Pashto, and Dari.
 
 Text: {{{text}}}
 
@@ -48,7 +49,9 @@ English:
 
 Urdu:
 
-Pashto: `,
+Pashto: 
+
+Dari: `,
 });
 
 const suggestTranslationsFlow = ai.defineFlow(

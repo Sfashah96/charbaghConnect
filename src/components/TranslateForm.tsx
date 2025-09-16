@@ -11,6 +11,7 @@ type TranslationState = {
   english?: string;
   urdu?: string;
   pashto?: string;
+  dari?: string;
 } | null;
 
 export function TranslateForm() {
@@ -38,7 +39,7 @@ export function TranslateForm() {
   };
 
   return (
-    <div className="w-full max-w-4xl mx-auto space-y-8">
+    <div className="w-full max-w-6xl mx-auto space-y-8">
       <form onSubmit={handleSubmit} className="space-y-4">
         <Textarea
           placeholder="Enter text to translate..."
@@ -73,7 +74,7 @@ export function TranslateForm() {
       {translations && (
         <div className="space-y-6">
             <h3 className="text-2xl font-semibold text-center">Translation Suggestions</h3>
-            <div className="grid gap-6 md:grid-cols-3">
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             <Card>
               <CardHeader>
                 <CardTitle>English</CardTitle>
@@ -96,6 +97,14 @@ export function TranslateForm() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground text-right" dir="rtl">{translations.pashto}</p>
+              </CardContent>
+            </Card>
+             <Card>
+              <CardHeader>
+                <CardTitle>Dari (دری)</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-right" dir="rtl">{translations.dari}</p>
               </CardContent>
             </Card>
           </div>
