@@ -272,3 +272,46 @@ export const jobs = [
     postedAt: '1 month ago',
   }
 ];
+
+export const lostAndFoundItems = [
+  {
+    id: '1',
+    status: 'lost' as const,
+    item: 'Brown Leather Wallet',
+    description: 'A brown leather wallet containing a driver\'s license and some cash. Lost probably near the main bazaar.',
+    location: 'Main Bazaar, Charbagh',
+    date: '2 days ago',
+    contactName: 'Ahmad Khan',
+    imageId: 'lost-1',
+  },
+  {
+    id: '2',
+    status: 'found' as const,
+    item: 'Set of Keys',
+    description: 'A bunch of keys with a distinctive green keychain. Found on a bench in Charbagh Park.',
+    location: 'Charbagh Park',
+    date: '1 day ago',
+    contactName: 'Community Admin',
+    imageId: 'lost-2',
+  },
+  {
+    id: '3',
+    status: 'lost' as const,
+    item: 'Samsung Smartphone',
+    description: 'Black Samsung Galaxy phone in a blue case. It has a picture of a child as the lock screen. I think I dropped it while getting off the bus.',
+    location: 'Charbagh Bus Stand',
+    date: '5 days ago',
+    contactName: 'Maria Bibi',
+    imageId: 'lost-3',
+  },
+  {
+    id: '4',
+    status: 'found' as const,
+    item: 'Child\'s School Bag',
+    description: 'A small red backpack with school books inside. The name "Zain" is written on it. Found near The Knowledge School.',
+    location: 'Near The Knowledge School',
+    date: '3 days ago',
+    contactName: 'Shopkeeper Ali',
+    imageId: 'lost-4',
+  },
+];

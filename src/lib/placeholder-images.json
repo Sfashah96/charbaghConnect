@@ -83,6 +83,30 @@
       "description": "A tailor sewing clothes.",
       "imageUrl": "https://picsum.photos/seed/business9/600/400",
       "imageHint": "tailor sewing"
+    },
+    {
+      "id": "lost-1",
+      "description": "A lost wallet on the ground.",
+      "imageUrl": "https://picsum.photos/seed/lost1/600/400",
+      "imageHint": "lost wallet"
+    },
+    {
+      "id": "lost-2",
+      "description": "A set of keys on a bench.",
+      "imageUrl": "https://picsum.photos/seed/lost2/600/400",
+      "imageHint": "keys bench"
+    },
+    {
+      "id": "lost-3",
+      "description": "A smartphone lying on the pavement.",
+      "imageUrl": "https://picsum.photos/seed/lost3/600/400",
+      "imageHint": "lost phone"
+    },
+    {
+      "id": "lost-4",
+      "description": "A child's school bag.",
+      "imageUrl": "https://picsum.photos/seed/lost4/600/400",
+      "imageHint": "school bag"
     }
   ]
 }
