@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { getTranslationSuggestions } from "@/app/translate/actions";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
@@ -8,24 +8,25 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Loader2 } from "lucide-react";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
+import { Input } from "@/components/ui/input";
 
 type TranslationState = {
   english?: string;
   urdu?: string;
   pashto?: string;
-  dari?: string;
+  other?: string;
 } | null;
 
 const availableLanguages = [
     { id: "english", label: "English" },
     { id: "urdu", label: "Urdu" },
     { id: "pashto", label: "Pashto" },
-    { id: "dari", label: "Dari" },
 ];
 
 export function TranslateForm() {
   const [text, setText] = useState("");
-  const [selectedLanguages, setSelectedLanguages] = useState<string[]>(["english", "urdu", "pashto", "dari"]);
+  const [selectedLanguages, setSelectedLanguages] = useState<string[]>(["english", "urdu", "pashto"]);
+  const [otherLanguages, setOtherLanguages] = useState("");
   const [translations, setTranslations] = useState<TranslationState>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -36,15 +37,29 @@ export function TranslateForm() {
     );
   }
 
+  const otherTranslations = useMemo(() => {
+    if (!translations?.other) return null;
+    try {
+      return JSON.parse(translations.other);
+    } catch (e) {
+      console.error("Failed to parse other translations:", e);
+      return null;
+    }
+  }, [translations]);
+
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (!text.trim() || selectedLanguages.length === 0) return;
+    
+    const otherLangs = otherLanguages.split(',').map(lang => lang.trim()).filter(Boolean);
+    const allLanguages = [...selectedLanguages, ...otherLangs];
+
+    if (!text.trim() || allLanguages.length === 0) return;
 
     setIsLoading(true);
     setError(null);
     setTranslations(null);
 
-    const result = await getTranslationSuggestions({ text, targetLanguages: selectedLanguages });
+    const result = await getTranslationSuggestions({ text, targetLanguages: allLanguages });
 
     if (result.success && result.data) {
       setTranslations(result.data);
@@ -66,7 +81,7 @@ export function TranslateForm() {
         />
 
         <div className="space-y-4">
-            <h4 className="font-medium">Select languages to translate into:</h4>
+            <h4 className="font-medium">Select local languages:</h4>
             <div className="flex flex-wrap gap-x-6 gap-y-3">
                 {availableLanguages.map(lang => (
                     <div key={lang.id} className="flex items-center space-x-2">
@@ -83,7 +98,19 @@ export function TranslateForm() {
             </div>
         </div>
 
-        <Button type="submit" disabled={isLoading || !text.trim() || selectedLanguages.length === 0} className="w-full sm:w-auto">
+        <div className="space-y-4">
+          <Label htmlFor="other-languages" className="font-medium">
+            Translate into other languages (comma-separated):
+          </Label>
+          <Input
+            id="other-languages"
+            placeholder="e.g., French, Spanish, Arabic"
+            value={otherLanguages}
+            onChange={(e) => setOtherLanguages(e.target.value)}
+          />
+        </div>
+
+        <Button type="submit" disabled={isLoading || !text.trim()} className="w-full sm:w-auto">
           {isLoading ? (
             <>
               <Loader2 className="mr-2 h-4 w-4 animate-spin" />
@@ -109,7 +136,7 @@ export function TranslateForm() {
       {translations && (
         <div className="space-y-6">
             <h3 className="text-2xl font-semibold text-center">Translation Suggestions</h3>
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {translations.english && (
               <Card>
                 <CardHeader>
@@ -140,16 +167,16 @@ export function TranslateForm() {
                 </CardContent>
               </Card>
             )}
-            {translations.dari && (
-              <Card>
-                <CardHeader>
-                  <CardTitle>Dari (دری)</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground text-right" dir="rtl">{translations.dari}</p>
-                </CardContent>
-              </Card>
-            )}
+             {otherTranslations && Object.entries(otherTranslations).map(([lang, text]) => (
+                 <Card key={lang}>
+                    <CardHeader>
+                        <CardTitle className="capitalize">{lang}</CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                        <p className="text-muted-foreground">{String(text)}</p>
+                    </CardContent>
+                </Card>
+             ))}
           </div>
         </div>
       )}
