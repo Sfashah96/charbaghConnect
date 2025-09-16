@@ -14,6 +14,7 @@ const navLinks = [
   { href: "/jobs", label: "Jobs" },
   { href: "/support", label: "Support" },
   { href: "/translate", label: "Translate" },
+  { href: "/lost-and-found", label: "Lost & Found" },
 ];
 
 export function Header() {

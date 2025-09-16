@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Map, LifeBuoy, Languages, MessageSquare, Briefcase, Newspaper, Camera, Building } from 'lucide-react';
+import { ArrowRight, Map, LifeBuoy, Languages, MessageSquare, Briefcase, Building, SearchX } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { tourismAttractions, businesses, forumTopics } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
@@ -45,6 +45,12 @@ const quickLinks = [
     description: 'Find job opportunities within the community.',
     href: '/jobs',
     icon: <Briefcase className="h-8 w-8 text-primary" />,
+  },
+  {
+    title: 'Lost & Found',
+    description: 'Report lost items or post items you have found.',
+    href: '/lost-and-found',
+    icon: <SearchX className="h-8 w-8 text-primary" />,
   },
 ];
 
@@ -106,7 +112,7 @@ export default function Home() {
             </div>
           </div>
           <div className="mx-auto grid max-w-5xl items-stretch gap-8 sm:grid-cols-2 md:gap-12 lg:grid-cols-3 mt-12">
-            {quickLinks.map((link) => (
+            {quickLinks.slice(0, 6).map((link) => (
               <Link href={link.href} key={link.title} className="block group">
                 <Card className="h-full border-2 border-transparent group-hover:border-primary group-hover:shadow-lg transition-all duration-300 transform group-hover:-translate-y-1">
                   <CardHeader className="flex flex-row items-center gap-4 pb-2">
@@ -120,6 +126,19 @@ export default function Home() {
               </Link>
             ))}
           </div>
+           <div className="mx-auto max-w-5xl mt-8 flex justify-center">
+             <Link href={quickLinks[6].href} key={quickLinks[6].title} className="block group w-full lg:w-1/3 md:w-1/2 sm:w-2/3">
+                <Card className="h-full border-2 border-transparent group-hover:border-primary group-hover:shadow-lg transition-all duration-300 transform group-hover:-translate-y-1">
+                  <CardHeader className="flex flex-row items-center gap-4 pb-2">
+                    {quickLinks[6].icon}
+                    <CardTitle className="text-xl">{quickLinks[6].title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <CardDescription>{quickLinks[6].description}</CardDescription>
+                  </CardContent>
+                </Card>
+              </Link>
+           </div>
         </div>
       </section>
       
