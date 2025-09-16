@@ -205,6 +205,32 @@ export const businesses: Business[] = [
         location: { lat: 35.122, lng: 72.478 },
         imageId: 'business-7',
         createdAt: '2023-07-08T10:30:00Z',
+    },
+    {
+        id: '8',
+        name: 'Charbagh Plumbing Services',
+        slug: 'charbagh-plumbing-services',
+        category: 'service',
+        description: 'Professional and reliable plumbing services for all your needs. From fixing leaky faucets to installing new pipes, we handle all residential and commercial plumbing jobs with expertise.',
+        ownerName: 'Irfanullah',
+        phone: '+92 315 1234567',
+        address: 'Gulshan Colony, Charbagh',
+        location: { lat: 35.113, lng: 72.465 },
+        imageId: 'business-8',
+        createdAt: '2023-08-01T11:00:00Z',
+    },
+    {
+        id: '9',
+        name: 'Zameer Tailoring House',
+        slug: 'zameer-tailoring-house',
+        category: 'shop',
+        description: 'Expert tailoring for men\'s shalwar kameez and waistcoats. We are known for our precise fitting, quality stitching, and a wide variety of fabrics. Get your custom outfits made by the best in town.',
+        ownerName: 'Zameer Ahmed',
+        phone: '+92 333 7654321',
+        address: 'Old Bazaar, Charbagh',
+        location: { lat: 35.117, lng: 72.471 },
+        imageId: 'business-9',
+        createdAt: '2023-09-15T15:00:00Z',
     }
 ];
 

@@ -71,6 +71,18 @@
       "description": "An auto mechanic repairing a car engine.",
       "imageUrl": "https://picsum.photos/seed/business7/600/400",
       "imageHint": "auto mechanic"
+    },
+    {
+      "id": "business-8",
+      "description": "A plumber fixing a sink.",
+      "imageUrl": "https://picsum.photos/seed/business8/600/400",
+      "imageHint": "plumber working"
+    },
+    {
+      "id": "business-9",
+      "description": "A tailor sewing clothes.",
+      "imageUrl": "https://picsum.photos/seed/business9/600/400",
+      "imageHint": "tailor sewing"
     }
   ]
 }
