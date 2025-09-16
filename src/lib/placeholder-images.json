@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A scenic view of the Swat valley, representing Charbagh.",
+      "imageUrl": "https://picsum.photos/seed/swatconnect-hero/1920/1080",
+      "imageHint": "swat valley"
+    },
+    {
+      "id": "tourism-1",
+      "description": "A beautiful lake in the mountains near Charbagh.",
+      "imageUrl": "https://picsum.photos/seed/tourism1/600/400",
+      "imageHint": "mountain lake"
+    },
+    {
+      "id": "tourism-2",
+      "description": "A lush green meadow with mountains in the background.",
+      "imageUrl": "https://picsum.photos/seed/tourism2/600/400",
+      "imageHint": "green meadow"
+    },
+    {
+      "id": "tourism-3",
+      "description": "Ancient ruins with historical significance.",
+      "imageUrl": "https://picsum.photos/seed/tourism3/600/400",
+      "imageHint": "ancient ruins"
+    },
+    {
+      "id": "tourism-4",
+      "description": "A bustling local market in a Swat town.",
+      "imageUrl": "https://picsum.photos/seed/tourism4/600/400",
+      "imageHint": "local market"
+    }
+  ]
 }
