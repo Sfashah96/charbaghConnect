@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/tourism", label: "Tourism" },
   { href: "/businesses", label: "Directory" },
   { href: "/forum", label: "Forum" },
+  { href: "/jobs", label: "Jobs" },
   { href: "/support", label: "Support" },
   { href: "/translate", label: "Translate" },
 ];
