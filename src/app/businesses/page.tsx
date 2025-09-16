@@ -60,8 +60,8 @@ export default function BusinessesPage() {
                 </div>
                 <CardHeader>
                   <div className="flex justify-between items-start">
-                    <CardTitle className="text-xl group-hover:text-primary transition-colors">{business.name}</CardTitle>
-                    <Badge variant="secondary" className="capitalize">{business.category}</Badge>
+                    <CardTitle className="group-hover:text-primary transition-colors">{business.name}</CardTitle>
+                    <Badge variant="secondary" className="capitalize shrink-0">{business.category}</Badge>
                   </div>
                 </CardHeader>
                 <CardContent>

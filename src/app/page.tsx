@@ -167,7 +167,7 @@ export default function Home() {
                     )}
                   </div>
                   <CardHeader>
-                    <CardTitle className="text-xl font-semibold">{attraction.name}</CardTitle>
+                    <CardTitle>{attraction.name}</CardTitle>
                   </CardHeader>
                   <CardContent>
                     <CardDescription className="line-clamp-3">{attraction.description}</CardDescription>
@@ -211,7 +211,7 @@ export default function Home() {
                                 </div>
                                 <CardHeader>
                                     <div className="flex justify-between items-start">
-                                        <CardTitle className="text-xl font-semibold group-hover:text-primary transition-colors">{business.name}</CardTitle>
+                                        <CardTitle className="group-hover:text-primary transition-colors">{business.name}</CardTitle>
                                         <Badge variant="secondary" className="capitalize shrink-0">{business.category}</Badge>
                                     </div>
                                 </CardHeader>
@@ -244,7 +244,7 @@ export default function Home() {
                     <Card key={topic.id} className="hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
                         <CardHeader>
                             <Link href={`/forum/${topic.slug}`}>
-                                <CardTitle className="text-xl font-semibold hover:text-primary transition-colors">{topic.title}</CardTitle>
+                                <CardTitle className="hover:text-primary transition-colors">{topic.title}</CardTitle>
                             </Link>
                             <div className="flex items-center gap-4 text-sm text-muted-foreground pt-2">
                                 <div className="flex items-center gap-2">

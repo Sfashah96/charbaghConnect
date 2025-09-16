@@ -27,7 +27,7 @@ export default function JobsPage() {
             <CardHeader>
               <div className="flex justify-between items-start">
                 <div>
-                  <CardTitle className="text-xl">{job.title}</CardTitle>
+                  <CardTitle>{job.title}</CardTitle>
                   <CardDescription className="pt-1">{job.company}</CardDescription>
                 </div>
                 <Badge variant="secondary">{job.type}</Badge>

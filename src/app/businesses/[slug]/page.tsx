@@ -94,7 +94,7 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
           </Card>
           
           <Card>
-            <CardHeader className="flex flex-row items-center justify-between">
+            <CardHeader className="flex flex-row items-center justify-between pb-2">
                 <CardTitle>Location</CardTitle>
                 <Button variant="outline" size="sm" asChild>
                     <Link href={googleMapsUrl} target="_blank">
@@ -142,7 +142,7 @@ export default function BusinessDetailPage({ params }: { params: { slug: string 
                         )}
                         </div>
                         <CardHeader>
-                        <CardTitle className="text-lg group-hover:text-primary transition-colors">{related.name}</CardTitle>
+                        <CardTitle className="group-hover:text-primary transition-colors">{related.name}</CardTitle>
                         </CardHeader>
                         <CardContent>
                           <CardDescription className="line-clamp-2">{related.description}</CardDescription>

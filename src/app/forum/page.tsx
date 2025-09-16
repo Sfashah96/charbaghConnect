@@ -28,7 +28,7 @@ export default function ForumPage() {
           <Card key={topic.id}>
             <CardHeader>
               <Link href={`/forum/${topic.slug}`}>
-                  <CardTitle className="text-xl hover:text-primary transition-colors">{topic.title}</CardTitle>
+                  <CardTitle className="hover:text-primary transition-colors">{topic.title}</CardTitle>
               </Link>
               <div className="flex items-center gap-4 text-sm text-muted-foreground pt-2">
                 <div className="flex items-center gap-2">

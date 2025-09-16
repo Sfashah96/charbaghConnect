@@ -31,7 +31,7 @@ export default function TourismPage() {
               </div>
               <div className="flex flex-col justify-center">
                 <CardHeader>
-                  <CardTitle className="text-2xl">{attraction.name}</CardTitle>
+                  <CardTitle>{attraction.name}</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <CardDescription className="text-base">{attraction.description}</CardDescription>
