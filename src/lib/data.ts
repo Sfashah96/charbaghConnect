@@ -1,4 +1,5 @@
 
+
 export const tourismAttractions = [
   {
     id: '1',
@@ -205,4 +206,43 @@ export const businesses: Business[] = [
         imageId: 'business-7',
         createdAt: '2023-07-08T10:30:00Z',
     }
+];
+
+export const jobs = [
+  {
+    id: '1',
+    title: 'Primary School Teacher',
+    company: 'The Knowledge School, Charbagh Campus',
+    location: 'Charbagh, Swat',
+    type: 'Full-time',
+    description: 'Seeking a passionate and qualified teacher for primary classes. Must have a Bachelor\'s degree in Education or a related field. Experience is preferred but fresh graduates are encouraged to apply.',
+    postedAt: '3 days ago',
+  },
+  {
+    id: '2',
+    title: 'Hotel Manager',
+    company: 'Charbagh Hotel & Restaurant',
+    location: 'Charbagh, Swat',
+    type: 'Full-time',
+    description: 'We are looking for an experienced Hotel Manager to oversee our daily operations. The ideal candidate will have a background in hospitality management and excellent customer service skills.',
+    postedAt: '1 week ago',
+  },
+  {
+    id: '3',
+    title: 'Pharmacist Assistant',
+    company: 'Swat Herbal Clinic',
+    location: 'Charbagh, Swat',
+    type: 'Part-time',
+    description: 'Part-time position available for an assistant to help with dispensing herbal medicines and managing inventory. A background in science or healthcare is a plus.',
+    postedAt: '2 weeks ago',
+  },
+  {
+    id: '4',
+    title: 'Web Developer (Remote)',
+    company: 'Swat Digital Solutions',
+    location: 'Remote',
+    type: 'Contract',
+    description: 'Looking for a skilled web developer for a 3-month contract project. Must be proficient in Next.js, TypeScript, and Tailwind CSS to help build community-focused web applications.',
+    postedAt: '1 month ago',
+  }
 ];

@@ -1,6 +1,8 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { PlusCircle } from "lucide-react";
+import { PlusCircle, Briefcase, MapPin, Clock } from "lucide-react";
+import { jobs } from "@/lib/data";
+import { Badge } from "@/components/ui/badge";
 
 export default function JobsPage() {
   return (
@@ -19,17 +21,37 @@ export default function JobsPage() {
         </Button>
       </div>
 
-      <div className="max-w-4xl mx-auto text-center">
-         <Card>
+      <div className="max-w-4xl mx-auto space-y-6">
+        {jobs.map((job) => (
+          <Card key={job.id} className="hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
-                <CardTitle>Coming Soon!</CardTitle>
+              <div className="flex justify-between items-start">
+                <div>
+                  <CardTitle className="text-xl">{job.title}</CardTitle>
+                  <CardDescription className="pt-1">{job.company}</CardDescription>
+                </div>
+                <Badge variant="secondary">{job.type}</Badge>
+              </div>
             </CardHeader>
             <CardContent>
-                <CardDescription>
-                    The jobs board is currently under construction. Please check back later for job postings.
-                </CardDescription>
+              <p className="text-muted-foreground mb-4">{job.description}</p>
+              <div className="flex flex-col sm:flex-row sm:items-center sm:gap-6 text-sm text-muted-foreground">
+                 <div className="flex items-center gap-2">
+                    <Briefcase className="h-4 w-4" />
+                    <span>{job.company}</span>
+                 </div>
+                 <div className="flex items-center gap-2">
+                    <MapPin className="h-4 w-4" />
+                    <span>{job.location}</span>
+                 </div>
+                 <div className="flex items-center gap-2">
+                    <Clock className="h-4 w-4" />
+                    <span>{job.postedAt}</span>
+                 </div>
+              </div>
             </CardContent>
-         </Card>
+          </Card>
+        ))}
       </div>
     </div>
   );
