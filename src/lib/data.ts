@@ -2,26 +2,26 @@
 export const tourismAttractions = [
   {
     id: '1',
-    name: 'Malam Jabba',
-    description: 'A premier ski resort in the Hindu Kush mountain range, offering stunning views and winter sports activities. It\'s a perfect getaway for adventure enthusiasts.',
+    name: 'Malam Jabba Ski Resort',
+    description: 'An iconic hill station in the Hindu Kush range, Malam Jabba is home to Pakistan\'s most prominent ski resort. At 8,700 feet, it offers breathtaking panoramic views of the Swat valley, thick pine forests, and majestic mountain peaks. Beyond skiing in winter, it\'s a year-round destination for zip-lining, hiking, and enjoying the serene alpine environment.',
     imageId: 'tourism-1',
   },
   {
     id: '2',
     name: 'Kalam Valley',
-    description: 'Known for its mesmerizing lakes, waterfalls, and lush green hills, Kalam Valley is a paradise for nature lovers. It is surrounded by majestic snow-capped mountains.',
+    description: 'A breathtakingly beautiful valley often called the "Switzerland of the East." Kalam is a paradise for nature lovers, famous for its lush green hills, dense forests, and crystal-clear Swat River. It serves as a base for exploring pristine lakes like Mahodand and Kundol, offering opportunities for camping, fishing, and trekking amidst stunning landscapes.',
     imageId: 'tourism-2',
   },
   {
     id: '3',
-    name: 'Udegram',
-    description: 'An important archaeological site with ruins dating back to the Indo-Greek period. Explore the historic castle and mosque for a glimpse into the region\'s rich past.',
+    name: 'Udegram Archaeological Site',
+    description: 'Step back in time at Udegram, one of Swat\'s most significant historical sites. This ancient city, which was conquered by Alexander the Great, features the ruins of a historic castle, a mosque, and excavated artifacts dating back to the Indo-Greek and Kushan periods. It provides a fascinating glimpse into the region\'s rich Buddhist and pre-Islamic heritage.',
     imageId: 'tourism-3',
   },
   {
     id: '4',
     name: 'Mingora Bazaar',
-    description: 'The bustling main bazaar of Swat, where you can find everything from traditional handicrafts and shawls to local delicacies. A great place to experience local culture.',
+    description: 'Immerse yourself in the vibrant local culture at Mingora Bazaar, the commercial heart of Swat. This bustling marketplace is a sensory delight, offering everything from exquisite traditional Swati embroidery and handcrafted jewelry to aromatic spices and precious gemstones. It\'s the perfect place to shop for souvenirs and experience the daily life of the region.',
     imageId: 'tourism-4',
   },
 ];
@@ -59,7 +59,7 @@ export const forumTopics = [
     id: '1',
     title: 'Job Opportunity: Software Engineer at Tech Firm',
     slug: 'job-opportunity-software-engineer',
-    excerpt: 'A leading tech firm in Mingora is looking for an experienced software engineer. Required skills: React, Node.js, and a passion for building great products.',
+    excerpt: 'A leading tech firm in Mingora is looking for an experienced software engineer. Required skills: React, Node.js, and a passion for building great products that serve the local community. This is a great chance to work on exciting projects without leaving Swat.',
     category: 'Jobs',
     author: {
       name: 'Ali Khan',
@@ -72,7 +72,7 @@ export const forumTopics = [
     id: '2',
     title: 'Best hiking trails for beginners near Charbagh?',
     slug: 'best-hiking-trails-beginners',
-    excerpt: 'I\'m new to hiking and looking for recommendations for easy to moderate trails around Charbagh. Any suggestions would be greatly appreciated!',
+    excerpt: 'I\'m new to hiking and looking for recommendations for easy to moderate trails around Charbagh. I\'d love to find paths with great views that aren\'t too strenuous for a family outing. Any suggestions would be greatly appreciated!',
     category: 'Social',
     author: {
       name: 'Fatima Ahmed',
@@ -85,7 +85,7 @@ export const forumTopics = [
     id: '3',
     title: 'Discussion on improving local school facilities',
     slug: 'improving-local-school-facilities',
-    excerpt: 'Let\'s discuss how we as a community can contribute to improving the facilities in our local schools. All ideas are welcome.',
+    excerpt: 'Let\'s start a conversation on how we, as a community, can contribute to improving the facilities in our local schools. From fundraising for new equipment to volunteering for maintenance, all ideas are welcome to support our children\'s education.',
     category: 'Education',
     author: {
       name: 'Usman Tariq',
